@@ -11,4 +11,4 @@ The reasons for this schema is to take advantage of prefix matching to obtain li
 Just like most 9p filesystems a "ctl" file will be present for extra features like [ol_spoil(4)](https://olegdb.org/docs/0.1.6/en/documentation.html#ol_spoil)
 
 Some filenames are reserved for OlegFs metadata (such as Access Time, Owner etc.) and will follow this schema:
-> dir/.fname.fsmeta
+> dir//.fname.fsmeta
